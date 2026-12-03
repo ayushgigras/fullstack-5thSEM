@@ -1,0 +1,13 @@
+Execution context
+call stack
+memory vs code Execution phases
+lexical scope
+hoisting
+temporal dead zone
+closures (data encapsulation, currying, memoization)
+prototypes and prototype chaining
+ES6 classes
+Asynchronous JS& Event Loop Mechanics(Microtask vs task Queue)
+Promises
+async/wait
+Promise combinators

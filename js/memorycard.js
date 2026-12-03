@@ -8,3 +8,7 @@ let firstCard = null;
 let secondCard = null;
 let lockBoard = false;
 
+function shuffleCards() {
+    const cards = document.querySelectorAll('.card');
+    
+}

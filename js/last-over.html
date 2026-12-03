@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Last Over - Cricket Chase</title>
+    <link rel="stylesheet" href="last-over.css">
+</head>
+<body>
+    <main class="game">
+        <header class="topbar">
+            <a class="brand" href="#">LAST <span>OVER</span></a>
+            <p><i></i> FINAL OVER <b id="best-finish">BEST: -</b></p>
+        </header>
+
+        <section class="intro">
+            <p class="eyebrow">THE CROWD IS ON ITS FEET</p>
+            <h1>One over.<br><em>One chance.</em></h1>
+            <p>Time your shot as the ball arrives.<br>Can you finish the chase?</p>
+        </section>
+
+        <section class="setup">
+            <label>MATCH SETUP</label>
+            <div class="difficulty-options">
+                <button class="difficulty active" data-level="easy">☀ <span>EASY<small>12 RUNS</small></span></button>
+                <button class="difficulty" data-level="medium">◒ <span>MEDIUM<small>18 RUNS</small></span></button>
+                <button class="difficulty" data-level="hard">⚡ <span>HARD<small>24 RUNS</small></span></button>
+            </div>
+        </section>
+
+        <section class="scoreboard">
+            <div class="needed"><small>RUNS NEEDED</small><strong id="runs-needed">12</strong></div>
+            <div><small>BALLS LEFT</small><strong id="balls-left">6</strong></div>
+            <div><small>WICKETS</small><strong id="wickets-left">2</strong></div>
+            <div><small>YOUR SCORE</small><strong id="score">0<em>/12</em></strong></div>
+        </section>
+
+        <section class="pitch-card">
+            <div class="pitch-title"><span>OVER 20.1</span><span id="timing-status">WAITING FOR THE BALL</span></div>
+            <div class="stadium">
+                <div class="crowd"></div>
+                <div class="pitch">
+                    <span class="crease top"></span><span class="crease bottom"></span>
+                    <span class="stumps top-stumps"><b></b><b></b><b></b></span>
+                    <span class="stumps bottom-stumps"><b></b><b></b><b></b></span>
+                    <span class="batter"><i></i><b></b><em></em></span>
+                    <span class="ball" id="ball"></span>
+                </div>
+            </div>
+            <div class="timing">
+                <div class="timing-track"><span class="perfect"></span><span id="timing-cursor"></span></div>
+                <div><small>EARLY</small><b>PERFECT TIMING</b><small>LATE</small></div>
+            </div>
+            <button id="hit-button" class="hit-button"><kbd>SPACE</kbd> HIT THE BALL <span>↗</span></button>
+        </section>
+
+        <p id="commentary" class="commentary">✦ <span>Here we go - watch the ball closely.</span></p>
+
+        <section id="result-overlay" class="result-overlay" hidden>
+            <div class="result-card">
+                <small id="result-kicker">MATCH COMPLETE</small>
+                <h2 id="result-title">CHAMPION!</h2>
+                <p id="result-copy"></p>
+                <strong id="result-score">0/12</strong>
+                <button id="play-again">PLAY AGAIN <span>↗</span></button>
+            </div>
+        </section>
+    </main>
+    <script src="last-over.js"></script>
+</body>
+</html>

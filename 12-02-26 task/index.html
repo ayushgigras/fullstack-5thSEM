@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FocusBoard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <h1>FocusBoard</h1>
+      <button id="theme-toggle" type="button">Dark Mode</button>
+    </header>
+    <form id="task-form" class="task-form">
+      <input id="task-input" aria-label="Task description" placeholder="What needs to be done?" required>
+      <select id="priority-select" aria-label="Priority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+      <button class="primary" type="submit">Add Task</button>
+    </form>
+    <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter tasks">
+      <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter-btn" data-filter="active" aria-pressed="false">Active</button>
+      <button class="filter-btn" data-filter="completed" aria-pressed="false">Completed</button>
+    </div>
+    <ul class="task-list" id="task-list" aria-label="Tasks"></ul>
+    <footer class="app-footer">
+      <span id="task-counter" aria-live="polite">0 tasks remaining</span>
+      <button id="clear-completed">Clear Completed</button>
+    </footer>
+  </main>
+
+  <!-- One copy of this row is shown for each task. -->
+  <template id="task-row">
+    <li class="task-item">
+      <input type="checkbox">
+      <span class="task-text" title="Click to complete, double-click to edit"></span>
+      <span class="badge"></span>
+      <button type="button" class="delete">Delete</button>
+    </li>
+  </template>
+</body>
+</html>
